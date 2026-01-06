@@ -1,0 +1,61 @@
+/* 전체 화면 설정 */
+.app-container {
+  display: flex;         /* 옆으로 나란히 배치 */
+  height: 100vh;         /* 화면 높이 꽉 채우기 */
+  background-color: #121212; /* 배경 검은색 */
+  color: white;          /* 글자 흰색 */
+  font-family: sans-serif;
+  overflow: hidden;      /* 스크롤바 숨김 (필요시 내부에서 스크롤) */
+}
+
+/* 1. 사이드바 스타일 */
+.sidebar {
+  width: 240px;          /* 너비 고정 */
+  background-color: #000000;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  margin-bottom: 30px;
+  color: #1db954; /* 스포티파이 그린 색상 포인트 */
+}
+
+.menu li {
+  list-style: none;
+  padding: 10px 0;
+  cursor: pointer;
+  color: #b3b3b3;
+  font-weight: bold;
+}
+
+.menu li:hover, .menu li.active {
+  color: white; /* 마우스 올리면 흰색으로 */
+}
+
+/* 2. 메인 콘텐츠 스타일 */
+.main-content {
+  flex: 1;               /* 남은 공간 다 차지하기 */
+  background: linear-gradient(to bottom, #333, #121212); /* 그라데이션 배경 */
+  padding: 30px;
+  overflow-y: auto;      /* 노래 많아지면 스크롤 생기게 */
+  margin-bottom: 90px;   /* 플레이어 바에 가려지지 않게 여백 */
+}
+
+/* 3. 하단 플레이어 바 스타일 */
+.player-bar {
+  position: fixed;       /* 화면 아래에 고정 */
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 90px;
+  background-color: #181818;
+  border-top: 1px solid #282828;
+  display: flex;         /* 내부 요소 가로 정렬 */
+  justify-content: space-between; /* 양쪽 끝으로 배치 */
+  align-items: center;   /* 세로 중앙 정렬 */
+  padding: 0 20px;
+  box-sizing: border-box;
+  z-index: 10;
+}
